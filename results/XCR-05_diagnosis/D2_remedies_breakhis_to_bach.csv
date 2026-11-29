@@ -1,0 +1,136 @@
+direction,features,source_mag,method,bacc,bacc_sd,auroc,frac_predicted_malignant
+BreaKHis->BACH,colour,40,none (threshold 0.5),0.495,,0.3384,0.035
+BreaKHis->BACH,colour,40,target-median threshold,0.4,,0.3384,0.5
+BreaKHis->BACH,colour,40,per-center standardisation,0.355,,0.35690000000000005,0.625
+BreaKHis->BACH,colour,40,per-center standardisation + median threshold,0.4,,0.35690000000000005,0.5
+BreaKHis->BACH,colour,40,5-shot threshold,0.39560526315789474,0.04365178726989258,0.3384,
+BreaKHis->BACH,colour,40,10-shot threshold,0.3979166666666667,0.03481182882190946,0.3384,
+BreaKHis->BACH,colour,40,20-shot threshold,0.3992812499999999,0.03239874551487295,0.3384,
+BreaKHis->BACH,colour,40,oracle threshold (upper bound),0.5,,0.3384,
+BreaKHis->BACH,colour,40,oracle threshold after standardisation (upper bound),0.515,,0.35690000000000005,
+BreaKHis->BACH,colour,100,none (threshold 0.5),0.54,,0.47059999999999996,0.18
+BreaKHis->BACH,colour,100,target-median threshold,0.48,,0.47059999999999996,0.5
+BreaKHis->BACH,colour,100,per-center standardisation,0.475,,0.4884,0.525
+BreaKHis->BACH,colour,100,per-center standardisation + median threshold,0.46,,0.4884,0.5
+BreaKHis->BACH,colour,100,5-shot threshold,0.47650000000000003,0.02466325841792754,0.47059999999999996,
+BreaKHis->BACH,colour,100,10-shot threshold,0.47261111111111115,0.019926640149667003,0.47059999999999996,
+BreaKHis->BACH,colour,100,20-shot threshold,0.4703125,0.019751878866325602,0.47059999999999996,
+BreaKHis->BACH,colour,100,oracle threshold (upper bound),0.575,,0.47059999999999996,
+BreaKHis->BACH,colour,100,oracle threshold after standardisation (upper bound),0.5650000000000001,,0.4884,
+BreaKHis->BACH,colour,200,none (threshold 0.5),0.445,,0.4069,0.425
+BreaKHis->BACH,colour,200,target-median threshold,0.45,,0.4069,0.5
+BreaKHis->BACH,colour,200,per-center standardisation,0.505,,0.5654000000000001,0.555
+BreaKHis->BACH,colour,200,per-center standardisation + median threshold,0.48,,0.5654000000000001,0.5
+BreaKHis->BACH,colour,200,5-shot threshold,0.4265789473684211,0.029585080840015453,0.4069,
+BreaKHis->BACH,colour,200,10-shot threshold,0.4238055555555556,0.028357165902549063,0.4069,
+BreaKHis->BACH,colour,200,20-shot threshold,0.42340625000000004,0.028277347797088397,0.4069,
+BreaKHis->BACH,colour,200,oracle threshold (upper bound),0.53,,0.4069,
+BreaKHis->BACH,colour,200,oracle threshold after standardisation (upper bound),0.5700000000000001,,0.5654000000000001,
+BreaKHis->BACH,colour,400,none (threshold 0.5),0.565,,0.6266,0.715
+BreaKHis->BACH,colour,400,target-median threshold,0.58,,0.6266,0.5
+BreaKHis->BACH,colour,400,per-center standardisation,0.495,,0.5549999999999999,0.545
+BreaKHis->BACH,colour,400,per-center standardisation + median threshold,0.5,,0.5549999999999999,0.5
+BreaKHis->BACH,colour,400,5-shot threshold,0.5759473684210527,0.011404304965457248,0.6266,
+BreaKHis->BACH,colour,400,10-shot threshold,0.5761388888888888,0.014506251313157846,0.6266,
+BreaKHis->BACH,colour,400,20-shot threshold,0.5733125,0.019602594694325546,0.6266,
+BreaKHis->BACH,colour,400,oracle threshold (upper bound),0.6,,0.6266,
+BreaKHis->BACH,colour,400,oracle threshold after standardisation (upper bound),0.58,,0.5549999999999999,
+BreaKHis->BACH,colour,all,none (threshold 0.5),0.54,,0.38970000000000005,0.16
+BreaKHis->BACH,colour,all,target-median threshold,0.41,,0.38970000000000005,0.5
+BreaKHis->BACH,colour,all,per-center standardisation,0.43000000000000005,,0.44839999999999997,0.47
+BreaKHis->BACH,colour,all,per-center standardisation + median threshold,0.43,,0.44839999999999997,0.5
+BreaKHis->BACH,colour,all,5-shot threshold,0.42223684210526313,0.03828178616985591,0.38970000000000005,
+BreaKHis->BACH,colour,all,10-shot threshold,0.42311111111111116,0.030683771397279274,0.38970000000000005,
+BreaKHis->BACH,colour,all,20-shot threshold,0.42196875,0.027012565797004548,0.38970000000000005,
+BreaKHis->BACH,colour,all,oracle threshold (upper bound),0.585,,0.38970000000000005,
+BreaKHis->BACH,colour,all,oracle threshold after standardisation (upper bound),0.575,,0.44839999999999997,
+BreaKHis->BACH,resnet50,40,none (threshold 0.5),0.46,,0.37185,0.85
+BreaKHis->BACH,resnet50,40,target-median threshold,0.39,,0.37185,0.5
+BreaKHis->BACH,resnet50,40,per-center standardisation,0.495,,0.4609,0.655
+BreaKHis->BACH,resnet50,40,per-center standardisation + median threshold,0.46,,0.4609,0.5
+BreaKHis->BACH,resnet50,40,5-shot threshold,0.40128947368421053,0.01757845492534332,0.37185,
+BreaKHis->BACH,resnet50,40,10-shot threshold,0.39986111111111117,0.018670613835320315,0.37185,
+BreaKHis->BACH,resnet50,40,20-shot threshold,0.39990625,0.020314687382224226,0.37185,
+BreaKHis->BACH,resnet50,40,oracle threshold (upper bound),0.5,,0.37185,
+BreaKHis->BACH,resnet50,40,oracle threshold after standardisation (upper bound),0.53,,0.4609,
+BreaKHis->BACH,resnet50,100,none (threshold 0.5),0.5900000000000001,,0.6002000000000001,0.84
+BreaKHis->BACH,resnet50,100,target-median threshold,0.57,,0.6002000000000001,0.5
+BreaKHis->BACH,resnet50,100,per-center standardisation,0.65,,0.6632999999999999,0.65
+BreaKHis->BACH,resnet50,100,per-center standardisation + median threshold,0.61,,0.6632999999999999,0.5
+BreaKHis->BACH,resnet50,100,5-shot threshold,0.5935000000000001,0.014490205881283896,0.6002000000000001,
+BreaKHis->BACH,resnet50,100,10-shot threshold,0.5941388888888888,0.01355370547484214,0.6002000000000001,
+BreaKHis->BACH,resnet50,100,20-shot threshold,0.59421875,0.01706991024983728,0.6002000000000001,
+BreaKHis->BACH,resnet50,100,oracle threshold (upper bound),0.625,,0.6002000000000001,
+BreaKHis->BACH,resnet50,100,oracle threshold after standardisation (upper bound),0.66,,0.6632999999999999,
+BreaKHis->BACH,resnet50,200,none (threshold 0.5),0.52,,0.46265,0.93
+BreaKHis->BACH,resnet50,200,target-median threshold,0.46,,0.46265,0.5
+BreaKHis->BACH,resnet50,200,per-center standardisation,0.52,,0.49785,0.74
+BreaKHis->BACH,resnet50,200,per-center standardisation + median threshold,0.53,,0.49785,0.5
+BreaKHis->BACH,resnet50,200,5-shot threshold,0.4675,0.01625146488176756,0.46265,
+BreaKHis->BACH,resnet50,200,10-shot threshold,0.46713888888888894,0.014706779112091534,0.46265,
+BreaKHis->BACH,resnet50,200,20-shot threshold,0.46825000000000006,0.01967866865415443,0.46265,
+BreaKHis->BACH,resnet50,200,oracle threshold (upper bound),0.5249999999999999,,0.46265,
+BreaKHis->BACH,resnet50,200,oracle threshold after standardisation (upper bound),0.55,,0.49785,
+BreaKHis->BACH,resnet50,400,none (threshold 0.5),0.51,,0.49,0.96
+BreaKHis->BACH,resnet50,400,target-median threshold,0.48,,0.49,0.5
+BreaKHis->BACH,resnet50,400,per-center standardisation,0.515,,0.5208,0.685
+BreaKHis->BACH,resnet50,400,per-center standardisation + median threshold,0.54,,0.5208,0.5
+BreaKHis->BACH,resnet50,400,5-shot threshold,0.49102631578947364,0.017900908378504804,0.49,
+BreaKHis->BACH,resnet50,400,10-shot threshold,0.48547222222222225,0.020349397873823206,0.49,
+BreaKHis->BACH,resnet50,400,20-shot threshold,0.48431250000000003,0.024454917066921322,0.49,
+BreaKHis->BACH,resnet50,400,oracle threshold (upper bound),0.535,,0.49,
+BreaKHis->BACH,resnet50,400,oracle threshold after standardisation (upper bound),0.55,,0.5208,
+BreaKHis->BACH,resnet50,all,none (threshold 0.5),0.585,,0.6301,0.775
+BreaKHis->BACH,resnet50,all,target-median threshold,0.58,,0.6301,0.5
+BreaKHis->BACH,resnet50,all,per-center standardisation,0.58,,0.6430999999999999,0.64
+BreaKHis->BACH,resnet50,all,per-center standardisation + median threshold,0.6,,0.6430999999999999,0.5
+BreaKHis->BACH,resnet50,all,5-shot threshold,0.5907894736842105,0.016339117448710933,0.6301,
+BreaKHis->BACH,resnet50,all,10-shot threshold,0.5917499999999998,0.018291007538955417,0.6301,
+BreaKHis->BACH,resnet50,all,20-shot threshold,0.59015625,0.02140967125944488,0.6301,
+BreaKHis->BACH,resnet50,all,oracle threshold (upper bound),0.6100000000000001,,0.6301,
+BreaKHis->BACH,resnet50,all,oracle threshold after standardisation (upper bound),0.62,,0.6430999999999999,
+BreaKHis->BACH,phikon,40,none (threshold 0.5),0.42000000000000004,,0.3672,0.87
+BreaKHis->BACH,phikon,40,target-median threshold,0.42,,0.3672,0.5
+BreaKHis->BACH,phikon,40,per-center standardisation,0.4,,0.3574,0.78
+BreaKHis->BACH,phikon,40,per-center standardisation + median threshold,0.42,,0.3574,0.5
+BreaKHis->BACH,phikon,40,5-shot threshold,0.41668421052631577,0.020934603357325207,0.3672,
+BreaKHis->BACH,phikon,40,10-shot threshold,0.4171388888888889,0.02004452990250322,0.3672,
+BreaKHis->BACH,phikon,40,20-shot threshold,0.41540625,0.024043234982786738,0.3672,
+BreaKHis->BACH,phikon,40,oracle threshold (upper bound),0.5,,0.3672,
+BreaKHis->BACH,phikon,40,oracle threshold after standardisation (upper bound),0.5,,0.3574,
+BreaKHis->BACH,phikon,100,none (threshold 0.5),0.61,,0.8418999999999999,0.88
+BreaKHis->BACH,phikon,100,target-median threshold,0.74,,0.8418999999999999,0.5
+BreaKHis->BACH,phikon,100,per-center standardisation,0.675,,0.8099000000000001,0.775
+BreaKHis->BACH,phikon,100,per-center standardisation + median threshold,0.74,,0.8099000000000001,0.5
+BreaKHis->BACH,phikon,100,5-shot threshold,0.7430000000000001,0.013583740484129022,0.8418999999999999,
+BreaKHis->BACH,phikon,100,10-shot threshold,0.7476666666666668,0.015065290005936241,0.8418999999999999,
+BreaKHis->BACH,phikon,100,20-shot threshold,0.7434375,0.01822976189504405,0.8418999999999999,
+BreaKHis->BACH,phikon,100,oracle threshold (upper bound),0.765,,0.8418999999999999,
+BreaKHis->BACH,phikon,100,oracle threshold after standardisation (upper bound),0.74,,0.8099000000000001,
+BreaKHis->BACH,phikon,200,none (threshold 0.5),0.605,,0.887,0.885
+BreaKHis->BACH,phikon,200,target-median threshold,0.83,,0.887,0.5
+BreaKHis->BACH,phikon,200,per-center standardisation,0.74,,0.8604,0.71
+BreaKHis->BACH,phikon,200,per-center standardisation + median threshold,0.8,,0.8604,0.5
+BreaKHis->BACH,phikon,200,5-shot threshold,0.8059736842105264,0.02509636552026747,0.887,
+BreaKHis->BACH,phikon,200,10-shot threshold,0.8130277777777778,0.023396722757738287,0.887,
+BreaKHis->BACH,phikon,200,20-shot threshold,0.8161875000000001,0.024560114387966517,0.887,
+BreaKHis->BACH,phikon,200,oracle threshold (upper bound),0.8350000000000001,,0.887,
+BreaKHis->BACH,phikon,200,oracle threshold after standardisation (upper bound),0.815,,0.8604,
+BreaKHis->BACH,phikon,400,none (threshold 0.5),0.54,,0.8809,0.96
+BreaKHis->BACH,phikon,400,target-median threshold,0.78,,0.8809,0.5
+BreaKHis->BACH,phikon,400,per-center standardisation,0.66,,0.8503,0.77
+BreaKHis->BACH,phikon,400,per-center standardisation + median threshold,0.77,,0.8503,0.5
+BreaKHis->BACH,phikon,400,5-shot threshold,0.7767631578947367,0.018920137595910862,0.8809,
+BreaKHis->BACH,phikon,400,10-shot threshold,0.7801666666666666,0.01639133691697924,0.8809,
+BreaKHis->BACH,phikon,400,20-shot threshold,0.7827187500000001,0.017864261415952806,0.8809,
+BreaKHis->BACH,phikon,400,oracle threshold (upper bound),0.795,,0.8809,
+BreaKHis->BACH,phikon,400,oracle threshold after standardisation (upper bound),0.78,,0.8503,
+BreaKHis->BACH,phikon,all,none (threshold 0.5),0.5549999999999999,,0.6478999999999999,0.895
+BreaKHis->BACH,phikon,all,target-median threshold,0.59,,0.6478999999999999,0.5
+BreaKHis->BACH,phikon,all,per-center standardisation,0.545,,0.6049,0.705
+BreaKHis->BACH,phikon,all,per-center standardisation + median threshold,0.56,,0.6049,0.5
+BreaKHis->BACH,phikon,all,5-shot threshold,0.5763421052631579,0.022959662930532244,0.6478999999999999,
+BreaKHis->BACH,phikon,all,10-shot threshold,0.5746666666666665,0.0204248094117466,0.6478999999999999,
+BreaKHis->BACH,phikon,all,20-shot threshold,0.5715625,0.019801258640551104,0.6478999999999999,
+BreaKHis->BACH,phikon,all,oracle threshold (upper bound),0.635,,0.6478999999999999,
+BreaKHis->BACH,phikon,all,oracle threshold after standardisation (upper bound),0.605,,0.6049,

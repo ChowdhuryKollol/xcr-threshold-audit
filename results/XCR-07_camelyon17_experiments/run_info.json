@@ -1,0 +1,23 @@
+{
+  "notebook": "XCR-07",
+  "name": "camelyon17_experiments",
+  "run": "20261116_093210",
+  "test_mode": false,
+  "n_patches": 50000,
+  "n_patients": 43,
+  "hospitals": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "feature_sets": [
+    "colour",
+    "resnet50",
+    "phikon"
+  ],
+  "n_seeds": 2,
+  "n_folds": 5,
+  "pca_dim": 256
+}

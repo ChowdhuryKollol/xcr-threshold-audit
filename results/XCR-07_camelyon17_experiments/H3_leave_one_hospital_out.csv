@@ -1,0 +1,136 @@
+features,held_out,method,bacc,bacc_sd,auroc,frac_predicted_tumour
+colour,0,none (threshold 0.5),0.8574999999999999,,0.9337443999999999,0.4917
+colour,0,target-median threshold,0.857,,0.9337443999999999,0.5
+colour,0,per-hospital standardisation,0.8453999999999999,,0.9236167200000001,0.537
+colour,0,per-hospital standardisation + median threshold,0.851,,0.9236167200000001,0.5
+colour,0,5-shot threshold,0.8461136136136136,0.02394785417714204,0.9337443999999999,
+colour,0,10-shot threshold,0.8512740480961923,0.01147744474062696,0.9337443999999999,
+colour,0,20-shot threshold,0.852546686746988,0.0074821778854489585,0.9337443999999999,
+colour,0,oracle threshold (upper bound),0.8602000000000001,,0.9337443999999999,
+colour,0,oracle threshold after standardisation (upper bound),0.8533000000000001,,0.9236167200000001,
+colour,1,none (threshold 0.5),0.7551,,0.801758,0.4287
+colour,1,target-median threshold,0.7322,,0.801758,0.5
+colour,1,per-hospital standardisation,0.7863,,0.87628708,0.4311
+colour,1,per-hospital standardisation + median threshold,0.7786,,0.87628708,0.5
+colour,1,5-shot threshold,0.7399224224224225,0.020382859225079993,0.801758,
+colour,1,10-shot threshold,0.7450611222444888,0.013430306401106056,0.801758,
+colour,1,20-shot threshold,0.7472349397590361,0.009791987233633708,0.801758,
+colour,1,oracle threshold (upper bound),0.7612000000000001,,0.801758,
+colour,1,oracle threshold after standardisation (upper bound),0.7883,,0.87628708,
+colour,2,none (threshold 0.5),0.458,,0.56480136,0.2326
+colour,2,target-median threshold,0.5456,,0.56480136,0.5
+colour,2,per-hospital standardisation,0.6939,,0.7302582400000001,0.5443
+colour,2,per-hospital standardisation + median threshold,0.6876,,0.7302582400000001,0.5
+colour,2,5-shot threshold,0.5532012012012012,0.05051475353705582,0.56480136,
+colour,2,10-shot threshold,0.5542149298597194,0.041682981438865,0.56480136,
+colour,2,20-shot threshold,0.5540060240963856,0.030619940311264634,0.56480136,
+colour,2,oracle threshold (upper bound),0.6201000000000001,,0.56480136,
+colour,2,oracle threshold after standardisation (upper bound),0.695,,0.7302582400000001,
+colour,3,none (threshold 0.5),0.663,,0.73105712,0.3914
+colour,3,target-median threshold,0.655,,0.73105712,0.5
+colour,3,per-hospital standardisation,0.8508,,0.9176439200000001,0.4896
+colour,3,per-hospital standardisation + median threshold,0.851,,0.9176439200000001,0.5
+colour,3,5-shot threshold,0.6431711711711711,0.019574121316278382,0.73105712,
+colour,3,10-shot threshold,0.6450716432865731,0.014913610602792412,0.73105712,
+colour,3,20-shot threshold,0.6456887550200804,0.011528936129772883,0.73105712,
+colour,3,oracle threshold (upper bound),0.6639999999999999,,0.73105712,
+colour,3,oracle threshold after standardisation (upper bound),0.8533000000000001,,0.9176439200000001,
+colour,4,none (threshold 0.5),0.6005,,0.4607967599999999,0.7443
+colour,4,target-median threshold,0.4264,,0.4607967599999999,0.5
+colour,4,per-hospital standardisation,0.7145,,0.67619888,0.6541
+colour,4,per-hospital standardisation + median threshold,0.6454,,0.67619888,0.5
+colour,4,5-shot threshold,0.41474374374374373,0.07583839946361984,0.4607967599999999,
+colour,4,10-shot threshold,0.39700551102204407,0.049543670641681394,0.4607967599999999,
+colour,4,20-shot threshold,0.3935908634538153,0.03505152630008843,0.4607967599999999,
+colour,4,oracle threshold (upper bound),0.6405,,0.4607967599999999,
+colour,4,oracle threshold after standardisation (upper bound),0.7191,,0.67619888,
+resnet50,0,none (threshold 0.5),0.9288,,0.97586156,0.484
+resnet50,0,target-median threshold,0.9256,,0.97586156,0.5
+resnet50,0,per-hospital standardisation,0.9308000000000001,,0.9771596800000001,0.4684
+resnet50,0,per-hospital standardisation + median threshold,0.9286,,0.9771596800000001,0.5
+resnet50,0,5-shot threshold,0.9136191191191192,0.015992729560026998,0.97586156,
+resnet50,0,10-shot threshold,0.917943386773547,0.009530585430937124,0.97586156,
+resnet50,0,20-shot threshold,0.9190025100401605,0.006581334701882459,0.97586156,
+resnet50,0,oracle threshold (upper bound),0.9303,,0.97586156,
+resnet50,0,oracle threshold after standardisation (upper bound),0.9326,,0.9771596800000001,
+resnet50,1,none (threshold 0.5),0.8988,,0.9603726400000001,0.4614
+resnet50,1,target-median threshold,0.9028,,0.9603726400000001,0.5
+resnet50,1,per-hospital standardisation,0.8865,,0.9528060400000001,0.5181
+resnet50,1,per-hospital standardisation + median threshold,0.8876,,0.9528060400000001,0.5
+resnet50,1,5-shot threshold,0.8804169169169169,0.02222427863741241,0.9603726400000001,
+resnet50,1,10-shot threshold,0.8866487975951904,0.014580234303551381,0.9603726400000001,
+resnet50,1,20-shot threshold,0.888597891566265,0.011758916717752633,0.9603726400000001,
+resnet50,1,oracle threshold (upper bound),0.904,,0.9603726400000001,
+resnet50,1,oracle threshold after standardisation (upper bound),0.888,,0.9528060400000001,
+resnet50,2,none (threshold 0.5),0.9145,,0.96882572,0.4877
+resnet50,2,target-median threshold,0.9124,,0.96882572,0.5
+resnet50,2,per-hospital standardisation,0.9057,,0.96179876,0.5021
+resnet50,2,per-hospital standardisation + median threshold,0.9058,,0.96179876,0.5
+resnet50,2,5-shot threshold,0.9051036036036036,0.013465961929220942,0.96882572,
+resnet50,2,10-shot threshold,0.9079003006012024,0.0093496536931928,0.96882572,
+resnet50,2,20-shot threshold,0.9103719879518073,0.005976883238430778,0.96882572,
+resnet50,2,oracle threshold (upper bound),0.9166,,0.96882572,
+resnet50,2,oracle threshold after standardisation (upper bound),0.9094,,0.96179876,
+resnet50,3,none (threshold 0.5),0.9261,,0.97008752,0.4487
+resnet50,3,target-median threshold,0.9322,,0.97008752,0.5
+resnet50,3,per-hospital standardisation,0.933,,0.9703703199999999,0.4784
+resnet50,3,per-hospital standardisation + median threshold,0.9296,,0.9703703199999999,0.5
+resnet50,3,5-shot threshold,0.9127517517517518,0.0217886781895552,0.97008752,
+resnet50,3,10-shot threshold,0.9205996993987975,0.012675494377269945,0.97008752,
+resnet50,3,20-shot threshold,0.9214528112449798,0.009405037671004117,0.97008752,
+resnet50,3,oracle threshold (upper bound),0.9352,,0.97008752,
+resnet50,3,oracle threshold after standardisation (upper bound),0.9342,,0.9703703199999999,
+resnet50,4,none (threshold 0.5),0.8879,,0.9683775199999999,0.5605
+resnet50,4,target-median threshold,0.9146,,0.9683775199999999,0.5
+resnet50,4,per-hospital standardisation,0.915,,0.97317816,0.5258
+resnet50,4,per-hospital standardisation + median threshold,0.9212,,0.97317816,0.5
+resnet50,4,5-shot threshold,0.9021401401401401,0.019457380520609417,0.9683775199999999,
+resnet50,4,10-shot threshold,0.9084193386773546,0.011871474535750869,0.9683775199999999,
+resnet50,4,20-shot threshold,0.9118574297188755,0.006154192612218016,0.9683775199999999,
+resnet50,4,oracle threshold (upper bound),0.9164,,0.9683775199999999,
+resnet50,4,oracle threshold after standardisation (upper bound),0.9225,,0.97317816,
+phikon,0,none (threshold 0.5),0.9645,,0.9932240000000001,0.4709
+phikon,0,target-median threshold,0.9648,,0.9932240000000001,0.5
+phikon,0,per-hospital standardisation,0.9581,,0.98983672,0.4907
+phikon,0,per-hospital standardisation + median threshold,0.956,,0.98983672,0.5
+phikon,0,5-shot threshold,0.959546046046046,0.007400726618935597,0.9932240000000001,
+phikon,0,10-shot threshold,0.9608672344689378,0.005800381268827401,0.9932240000000001,
+phikon,0,20-shot threshold,0.9615953815261045,0.0037895188158391688,0.9932240000000001,
+phikon,0,oracle threshold (upper bound),0.9689,,0.9932240000000001,
+phikon,0,oracle threshold after standardisation (upper bound),0.9602999999999999,,0.98983672,
+phikon,1,none (threshold 0.5),0.9610000000000001,,0.9909772000000001,0.5084
+phikon,1,target-median threshold,0.9646,,0.9909772000000001,0.5
+phikon,1,per-hospital standardisation,0.9581,,0.9884856399999999,0.5021
+phikon,1,per-hospital standardisation + median threshold,0.958,,0.9884856399999999,0.5
+phikon,1,5-shot threshold,0.9624384384384385,0.005082880040226911,0.9909772000000001,
+phikon,1,10-shot threshold,0.9635470941883767,0.0031664753525598253,0.9909772000000001,
+phikon,1,20-shot threshold,0.9638895582329318,0.002469317041774086,0.9909772000000001,
+phikon,1,oracle threshold (upper bound),0.9678000000000001,,0.9909772000000001,
+phikon,1,oracle threshold after standardisation (upper bound),0.9607,,0.9884856399999999,
+phikon,2,none (threshold 0.5),0.9044,,0.97403248,0.4254
+phikon,2,target-median threshold,0.9092,,0.97403248,0.5
+phikon,2,per-hospital standardisation,0.9265,,0.9818976400000001,0.5289
+phikon,2,per-hospital standardisation + median threshold,0.9322,,0.9818976400000001,0.5
+phikon,2,5-shot threshold,0.903460960960961,0.010913268231724702,0.97403248,
+phikon,2,10-shot threshold,0.9053517034068136,0.006410517417126866,0.97403248,
+phikon,2,20-shot threshold,0.9074974899598394,0.0038234948340707116,0.97403248,
+phikon,2,oracle threshold (upper bound),0.9138000000000001,,0.97403248,
+phikon,2,oracle threshold after standardisation (upper bound),0.9338,,0.9818976400000001,
+phikon,3,none (threshold 0.5),0.9542,,0.9907741599999998,0.4566
+phikon,3,target-median threshold,0.966,,0.9907741599999998,0.5
+phikon,3,per-hospital standardisation,0.9541,,0.9879578400000001,0.5093
+phikon,3,per-hospital standardisation + median threshold,0.9574,,0.9879578400000001,0.5
+phikon,3,5-shot threshold,0.9574854854854854,0.012032011878750415,0.9907741599999998,
+phikon,3,10-shot threshold,0.9616508016032064,0.007614874065465784,0.9907741599999998,
+phikon,3,20-shot threshold,0.9628599397590363,0.0047786500554949,0.9907741599999998,
+phikon,3,oracle threshold (upper bound),0.9705,,0.9907741599999998,
+phikon,3,oracle threshold after standardisation (upper bound),0.9623999999999999,,0.9879578400000001,
+phikon,4,none (threshold 0.5),0.8569,,0.99258664,0.3589
+phikon,4,target-median threshold,0.9666,,0.99258664,0.5
+phikon,4,per-hospital standardisation,0.9367,,0.98272508,0.5243
+phikon,4,per-hospital standardisation + median threshold,0.9418,,0.98272508,0.5
+phikon,4,5-shot threshold,0.9543523523523524,0.011039892779639635,0.99258664,
+phikon,4,10-shot threshold,0.954751503006012,0.008225893668488214,0.99258664,
+phikon,4,20-shot threshold,0.9554427710843373,0.006592813135326841,0.99258664,
+phikon,4,oracle threshold (upper bound),0.9669,,0.99258664,
+phikon,4,oracle threshold after standardisation (upper bound),0.9424,,0.98272508,

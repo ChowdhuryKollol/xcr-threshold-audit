@@ -1,0 +1,4 @@
+features,accuracy,balanced_accuracy,chance
+colour,0.9042,0.9042,0.2
+resnet50,0.7421,0.7421,0.2
+phikon,0.9704,0.9704,0.2

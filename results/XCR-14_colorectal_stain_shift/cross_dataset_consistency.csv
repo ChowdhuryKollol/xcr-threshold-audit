@@ -1,0 +1,9 @@
+colorectal_or_predictor,camelyon17_or_outcome,n_encoders,spearman_rho,p_value
+stain_threshold_gap,threshold_gap,17,0.21568627450980393,0.40574068863392776
+stain_drop,threshold_gap,17,0.3970588235294118,0.11454177561107586
+robustness_index,robustness_index_cam,17,0.32843137254901966,0.19806893186877195
+stain_probe,site_probe,17,0.9068627450980394,5.182872510350787e-07
+stain_ece,single_ece,17,0.34068627450980393,0.18085079957050149
+stain_auroc,single_auroc,17,0.9093137254901962,4.274417714447823e-07
+robustness_index_cam,stain_threshold_gap,17,-0.24509803921568632,0.34304665309958526
+robustness_index,threshold_gap,17,-0.30637254901960786,0.23168960494057989

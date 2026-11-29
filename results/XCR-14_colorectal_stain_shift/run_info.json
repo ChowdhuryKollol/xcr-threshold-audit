@@ -1,0 +1,45 @@
+{
+  "notebook": "XCR-14",
+  "name": "colorectal_stain_shift",
+  "run": "20261126_100339",
+  "test_mode": false,
+  "encoders": [
+    "colour",
+    "convnext_b_in22k",
+    "dino_s16_imagenet",
+    "dinov2_b14",
+    "gigapath",
+    "h_optimus_0",
+    "kaiko_b16",
+    "lunit_dino_s16",
+    "lunit_dino_s8",
+    "lunit_swav_r50",
+    "phikon",
+    "phikon_v2",
+    "resnet50",
+    "transpath_mocov3",
+    "uni",
+    "uni2_h",
+    "virchow2",
+    "vit_b16_in21k"
+  ],
+  "analysis_version": 1,
+  "n_patches": 61180,
+  "meta": {
+    "source": "Zenodo 1214456 (Kather et al.)",
+    "n_per_class": 3000,
+    "paired_norm_nonorm": false,
+    "share_of_sampled_names_in_both": 0.0,
+    "classes": [
+      "ADI",
+      "BACK",
+      "DEB",
+      "LYM",
+      "MUC",
+      "MUS",
+      "NORM",
+      "STR",
+      "TUM"
+    ]
+  }
+}

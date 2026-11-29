@@ -1,0 +1,18 @@
+{
+  "notebook": "XCR-04",
+  "name": "pilot_experiments",
+  "run": "20261116_083047",
+  "test_mode": false,
+  "n_breakhis": 7909,
+  "n_breakhis_patients": 81,
+  "n_bach": 400,
+  "feature_sets": [
+    "colour",
+    "resnet50",
+    "phikon"
+  ],
+  "n_seeds": 5,
+  "n_folds": 5,
+  "n_boot": 1000,
+  "pca_dim": 256
+}

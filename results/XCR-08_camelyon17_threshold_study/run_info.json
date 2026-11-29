@@ -1,0 +1,29 @@
+{
+  "notebook": "XCR-08",
+  "name": "camelyon17_threshold_study",
+  "run": "20261116_095826",
+  "test_mode": false,
+  "n_patches": 50000,
+  "hospitals": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "feature_sets": [
+    "colour",
+    "resnet50",
+    "phikon"
+  ],
+  "budget": 8000,
+  "prevalences": [
+    0.1,
+    0.3,
+    0.5,
+    0.7,
+    0.9
+  ],
+  "n_s3_draws": 10,
+  "pca_dim": 256
+}

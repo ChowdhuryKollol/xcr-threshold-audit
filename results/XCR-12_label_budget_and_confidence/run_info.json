@@ -1,0 +1,45 @@
+{
+  "notebook": "XCR-12",
+  "name": "label_budget_and_confidence",
+  "run": "20261126_094551",
+  "test_mode": false,
+  "encoders": [
+    "colour",
+    "convnext_b_in22k",
+    "dino_s16_imagenet",
+    "dinov2_b14",
+    "gigapath",
+    "h_optimus_0",
+    "kaiko_b16",
+    "lunit_dino_s16",
+    "lunit_dino_s8",
+    "lunit_swav_r50",
+    "phikon",
+    "phikon_v2",
+    "resnet50",
+    "transpath_mocov3",
+    "uni",
+    "uni2_h",
+    "virchow2",
+    "vit_b16_in21k"
+  ],
+  "ks": [
+    4,
+    8,
+    16,
+    32,
+    64,
+    128,
+    256
+  ],
+  "prevalences": [
+    0.1,
+    0.3,
+    0.5,
+    0.7,
+    0.9
+  ],
+  "n_boot": 5000,
+  "n_draws": 3,
+  "n_shot_draws": 10
+}

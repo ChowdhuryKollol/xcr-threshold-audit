@@ -1,0 +1,5 @@
+dataset,rho,rho_ci_enc,rho_ci_lineage,rho_leave_one_lineage_out,partial,partial_ci_enc,partial_ci_lineage,partial_leave_one_lineage_out
+"Breast, BreaKHis to BACH",-0.4093137254901961,"[-0.77, 0.1]","[-0.77, -0.24]","[np.float64(-0.58), np.float64(-0.33)]",-0.5539215686274511,"[-0.86, 0.07]","[-0.8, 0.14]","[np.float64(-0.61), np.float64(-0.35)]"
+"Colorectal, stain and new patients",-0.6004901960784315,"[-0.9, -0.1]","[-0.94, 0.01]","[np.float64(-0.72), np.float64(-0.22)]",-0.7279411764705883,"[-0.9, -0.25]","[-0.95, -0.43]","[np.float64(-0.77), np.float64(-0.64)]"
+"Lymph node, hospitals (Camelyon17)",-0.6911764705882353,"[-0.92, -0.31]","[-0.91, -0.58]","[np.float64(-0.81), np.float64(-0.66)]",-0.6544117647058824,"[-0.91, -0.24]","[-0.95, -0.53]","[np.float64(-0.76), np.float64(-0.63)]"
+"Oral, collections",-0.022058823529411766,"[-0.55, 0.47]","[-0.78, 0.21]","[np.float64(-0.38), np.float64(0.08)]",0.012254901960784315,"[-0.55, 0.47]","[-0.6, 0.85]","[np.float64(-0.12), np.float64(0.05)]"

@@ -1,0 +1,42 @@
+{
+  "notebook": "XCR-11",
+  "name": "shift_aware_threshold",
+  "run": "20261126_085322",
+  "test_mode": false,
+  "encoders": [
+    "colour",
+    "convnext_b_in22k",
+    "dino_s16_imagenet",
+    "dinov2_b14",
+    "gigapath",
+    "h_optimus_0",
+    "kaiko_b16",
+    "lunit_dino_s16",
+    "lunit_dino_s8",
+    "lunit_swav_r50",
+    "phikon",
+    "phikon_v2",
+    "resnet50",
+    "transpath_mocov3",
+    "uni",
+    "uni2_h",
+    "virchow2",
+    "vit_b16_in21k"
+  ],
+  "score_version": 1,
+  "method_version": 1,
+  "n_fit": 2000,
+  "n_sub": 4000,
+  "n_draws": 3,
+  "prevalences": [
+    0.1,
+    0.3,
+    0.5,
+    0.7,
+    0.9
+  ],
+  "oof_folds": {
+    "single": 3,
+    "loho": 2
+  }
+}

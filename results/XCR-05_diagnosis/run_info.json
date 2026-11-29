@@ -1,0 +1,16 @@
+{
+  "notebook": "XCR-05",
+  "name": "diagnosis",
+  "run": "20261116_091053",
+  "test_mode": false,
+  "n_breakhis": 7909,
+  "n_patient_groups": 81,
+  "n_bach": 400,
+  "feature_sets": [
+    "colour",
+    "resnet50",
+    "phikon"
+  ],
+  "n_draws": 200,
+  "pca_dim": 256
+}

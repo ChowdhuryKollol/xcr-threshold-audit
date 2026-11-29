@@ -1,0 +1,9 @@
+*.npz
+*.pt
+*.pth
+*.safetensors
+*.bin
+cache/
+features/
+.ipynb_checkpoints/
+.env

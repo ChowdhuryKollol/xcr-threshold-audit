@@ -1,0 +1,5 @@
+dataset,fine,threshold failure,intermediate,ranking failure
+"Breast, BreaKHis to BACH","6 [0, 18]%","37 [15, 60]%","16 [4, 31]%","41 [15, 71]%"
+"Colorectal, stain and new patients","91 [81, 99]%","5 [0, 13]%","3 [0, 8]%","1 [0, 3]%"
+"Lymph node, hospitals (Camelyon17)","52 [39, 65]%","38 [28, 50]%","7 [3, 13]%","3 [0, 7]%"
+"Oral, collections","3 [0, 12]%","21 [0, 49]%","9 [0, 24]%","68 [33, 97]%"

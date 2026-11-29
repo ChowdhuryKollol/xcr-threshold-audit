@@ -1,0 +1,4 @@
+hypothesis,statistic,n,p_one_sided,supported
+H1,Spearman rho = -0.022,17,0.46651522452653765,False
+H2,mean(shot_mid@32 - mixture) = +0.0040; encoders improved 10/17,17,0.1644744873046875,False
+H3,targets ['S1_rahman']; mean(median - default) = +0.0121; encoders worse 6/17,17,0.9680862426757812,False

@@ -1,0 +1,4 @@
+collection,within_auroc_image_split,cross_auroc_as_target
+S1_rahman,"0.957 [0.948, 0.966]","0.604 [0.580, 0.627]"
+S3_ocdc,"0.968 [0.951, 0.980]","0.755 [0.720, 0.789]"
+S4_sinaiu,"0.998 [0.995, 1.000]","0.629 [0.606, 0.652]"

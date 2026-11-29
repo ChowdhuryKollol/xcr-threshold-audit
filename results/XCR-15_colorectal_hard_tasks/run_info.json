@@ -1,0 +1,48 @@
+{
+  "notebook": "XCR-15",
+  "name": "colorectal_hard_tasks",
+  "run": "20261126_101040",
+  "test_mode": false,
+  "encoders": [
+    "colour",
+    "convnext_b_in22k",
+    "dino_s16_imagenet",
+    "dinov2_b14",
+    "gigapath",
+    "h_optimus_0",
+    "kaiko_b16",
+    "lunit_dino_s16",
+    "lunit_dino_s8",
+    "lunit_swav_r50",
+    "phikon",
+    "phikon_v2",
+    "resnet50",
+    "transpath_mocov3",
+    "uni",
+    "uni2_h",
+    "virchow2",
+    "vit_b16_in21k"
+  ],
+  "pairs": [
+    [
+      "MUS",
+      "STR"
+    ],
+    [
+      "NORM",
+      "TUM"
+    ],
+    [
+      "DEB",
+      "STR"
+    ]
+  ],
+  "tasks": [
+    "TUM_vs_NORM",
+    "TUM_vs_rest",
+    "MUS_vs_STR",
+    "NORM_vs_TUM",
+    "DEB_vs_STR"
+  ],
+  "analysis_version": 1
+}

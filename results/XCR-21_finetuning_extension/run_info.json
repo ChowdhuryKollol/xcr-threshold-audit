@@ -1,0 +1,47 @@
+{
+  "notebook": "XCR-21",
+  "name": "finetuning_extension",
+  "run": "20261126_083926",
+  "test_mode": false,
+  "cfg": {
+    "resnet50": {
+      "size": 96,
+      "epochs": 8,
+      "batch": 128,
+      "lr": 0.0003,
+      "wd": 0.0001,
+      "seeds": [
+        0,
+        1
+      ]
+    },
+    "phikon": {
+      "size": 224,
+      "epochs": 3,
+      "batch": 64,
+      "lr": 2e-05,
+      "wd": 0.05,
+      "seeds": [
+        0,
+        1
+      ]
+    },
+    "resnet50_224": {
+      "size": 224,
+      "epochs": 8,
+      "batch": 128,
+      "lr": 0.0003,
+      "wd": 0.0001,
+      "seeds": [
+        0,
+        1
+      ]
+    }
+  },
+  "augs": [
+    "none",
+    "stain"
+  ],
+  "budget": 8000,
+  "n_runs": 120
+}

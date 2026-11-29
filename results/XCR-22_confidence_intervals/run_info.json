@@ -1,0 +1,7 @@
+{
+  "notebook": "XCR-22",
+  "name": "confidence_intervals",
+  "run": "20261126_123814",
+  "test_mode": false,
+  "n_boot": 1000
+}

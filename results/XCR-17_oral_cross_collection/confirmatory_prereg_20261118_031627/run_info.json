@@ -1,0 +1,35 @@
+{
+  "notebook": "XCR-17",
+  "name": "oral_cross_collection",
+  "run": "20261118_031627",
+  "test_mode": false,
+  "encoders": [
+    "colour",
+    "convnext_b_in22k",
+    "dino_s16_imagenet",
+    "dinov2_b14",
+    "kaiko_b16",
+    "lunit_dino_s16",
+    "lunit_dino_s8",
+    "lunit_swav_r50",
+    "phikon",
+    "phikon_v2",
+    "resnet50",
+    "transpath_mocov3",
+    "vit_b16_in21k"
+  ],
+  "analysis_version": 1,
+  "main": [
+    "S1_rahman",
+    "S3_ocdc",
+    "S4_sinaiu"
+  ],
+  "share": {
+    "S1_rahman": 0.7601659751037344,
+    "S3_ocdc": 0.44259077526987245,
+    "S4_sinaiu": 0.5868263473053892
+  },
+  "h3_targets": [
+    "S1_rahman"
+  ]
+}

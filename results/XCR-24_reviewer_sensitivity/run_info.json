@@ -1,0 +1,21 @@
+{
+  "notebook": "XCR-24",
+  "name": "reviewer_sensitivity",
+  "run": "20261128_163708",
+  "test_mode": false,
+  "k": [
+    8,
+    16,
+    32,
+    64
+  ],
+  "n_shot_draws": 10,
+  "n_xfit": 10,
+  "prevalences": [
+    0.1,
+    0.3,
+    0.5,
+    0.7,
+    0.9
+  ]
+}

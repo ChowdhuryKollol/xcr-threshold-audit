@@ -1,0 +1,20 @@
+{
+  "notebook": "XCR-25",
+  "name": "patient_grouped_labels",
+  "run": "20261128_205012",
+  "test_mode": false,
+  "k": [
+    8,
+    16,
+    32,
+    64
+  ],
+  "splits": 3,
+  "shot_draws": 10,
+  "protocols": [
+    "patch",
+    "patient_spread",
+    "patient_two"
+  ],
+  "patient_column": "patient"
+}
